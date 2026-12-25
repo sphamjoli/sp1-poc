@@ -19,7 +19,7 @@
     "ts-mocha": "11.1.0",
     "typescript": "5.2.2",
     "chai": "4.3.10",
-    "mocha": "11.8.0",
+    "mocha": "11.8.2",
     "ts-node": "10.9.2",
     "tsconfig-paths": "4.2.0"
   },
